@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guia passo a passo para criar a aplicação Bicicletas com o Codex.">
+  <title>Bicicletas × Codex — Guia de construção</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Bicicletas Codex — início">
+      <span class="brand-wheel" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="17" r="4"/><circle cx="18" cy="17" r="4"/><path d="m6 17 4-8 4 8m-8 0h8l4-7h-5M9 6h4"/></svg></span>
+      <span>Bicicletas <b>× Codex</b></span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="#visao">Visão geral</a><a href="#passos">Passo a passo</a><a href="#prompts">Prompts</a>
+    </nav>
+    <a class="mini-cta" href="#comecar">Começar <span>→</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="kicker"><span></span> Guia prático · sem experiência necessária</p>
+        <h1>Da ideia à app.<br><em>Uma pedalada de cada vez.</em></h1>
+        <p class="hero-lead">Aprende a usar o Codex para criar uma aplicação escolar de requisição de bicicletas — funcional, bonita e pronta a usar.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#passos">Ver o passo a passo <span>↓</span></a>
+          <a class="button ghost" href="#resultado"><span class="play">▶</span> Ver resultado</a>
+        </div>
+        <div class="hero-meta"><span><b>6</b> passos simples</span><i></i><span><b>~20</b> minutos</span><i></i><span><b>0€</b> para começar</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Ilustração de uma bicicleta ligada ao Codex">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-card code-a"><span class="dot coral"></span><code>index.html</code><b>✓</b></div>
+        <div class="code-card code-b"><span class="dot blue"></span><code>app.js</code><b>✓</b></div>
+        <svg class="bike-art" viewBox="0 0 600 410" aria-hidden="true">
+          <path class="road" d="M35 350c128-42 358-40 530 0"/>
+          <circle class="wheel" cx="160" cy="292" r="86"/><circle class="wheel" cx="448" cy="292" r="86"/>
+          <path class="frame" d="m160 292 76-130 70 130H160l100-87h126l62 87M236 162h-42m182-22h50m-40 2 62 150"/>
+          <circle class="hub" cx="160" cy="292" r="8"/><circle class="hub" cx="448" cy="292" r="8"/><circle class="hub" cx="306" cy="292" r="10"/>
+          <path class="spark" d="m483 72 7-18 7 18 18 7-18 7-7 18-7-18-18-7zM112 105l4-11 4 11 11 4-11 4-4 11-4-11-11-4z"/>
+        </svg>
+        <div class="codex-badge"><span>⌘</span><div><small>CRIADO COM</small><strong>Codex</strong></div></div>
+      </div>
+    </section>
+
+    <section class="intro" id="visao">
+      <div><p class="section-label">O PROJETO</p><h2>O que vamos construir?</h2></div>
+      <p>Uma aplicação web simples para gerir o empréstimo de bicicletas na escola, guardando tudo diretamente no navegador.</p>
+      <div class="feature-grid">
+        <article><span class="feature-icon coral-bg">＋</span><h3>Registar requisições</h3><p>Aluno, turma, bicicleta, hora e estado inicial.</p></article>
+        <article><span class="feature-icon mint-bg">✓</span><h3>Controlar devoluções</h3><p>Saber quais estão em uso e registar a entrega.</p></article>
+        <article><span class="feature-icon blue-bg">↗</span><h3>Exportar registos</h3><p>Descarregar o histórico num ficheiro CSV.</p></article>
+        <article><span class="feature-icon yellow-bg">⌁</span><h3>Funcionar offline</h3><p>Sem servidor, instalação ou contas adicionais.</p></article>
+      </div>
+    </section>
+
+    <section class="steps-section" id="passos">
+      <div class="section-head"><div><p class="section-label light">PASSO A PASSO</p><h2>Como dar vida à ideia</h2></div><p>Segue a sequência. O Codex trata do código; tu orientas o resultado.</p></div>
+      <div class="steps">
+        <article class="step"><div class="step-no">01</div><div><span class="step-tag">PREPARAR</span><h3>Abre a pasta no Codex</h3><p>Cria uma pasta chamada <code>Bicicletas</code> e abre-a no Codex. É aqui que todos os ficheiros da aplicação vão ficar.</p><div class="tip"><b>⌁ Dica</b><span>Começar numa pasta vazia ajuda o Codex a organizar tudo.</span></div></div></article>
+        <article class="step"><div class="step-no">02</div><div><span class="step-tag">EXPLICAR</span><h3>Descreve o que precisas</h3><p>Fala naturalmente: explica quem vai usar, que dados queres guardar e quais as ações principais.</p><button class="prompt-mini copy-button" data-copy="Cria uma aplicação web em português para gerir a requisição de bicicletas numa escola. Deve permitir registar aluno, turma, número da bicicleta, estado inicial, hora de levantamento e devolução. Guarda os dados no navegador e permite exportar CSV."><code>“Cria uma aplicação web para gerir…”</code><span>Copiar</span></button></div></article>
+        <article class="step"><div class="step-no">03</div><div><span class="step-tag">CONSTRUIR</span><h3>Deixa o Codex criar</h3><p>O Codex cria a estrutura, o aspeto visual e o funcionamento. Observa as alterações e pede explicações quando quiseres.</p><div class="file-row"><span>◇</span><code>index.html</code><small>Estrutura</small><span>◈</span><code>styles.css</code><small>Visual</small><span>⬡</span><code>app.js</code><small>Funções</small></div></div></article>
+        <article class="step"><div class="step-no">04</div><div><span class="step-tag">TESTAR</span><h3>Experimenta no browser</h3><p>Pede ao Codex para abrir a aplicação. Preenche um registo, faz uma devolução e confirma se os dados continuam lá depois de atualizar.</p><ul class="checklist"><li><span>✓</span> Testar o formulário</li><li><span>✓</span> Testar em telemóvel</li><li><span>✓</span> Exportar o CSV</li></ul></div></article>
+        <article class="step"><div class="step-no">05</div><div><span class="step-tag">MELHORAR</span><h3>Ajusta com novos pedidos</h3><p>Não precisas de acertar tudo à primeira. Pede uma alteração de cada vez e descreve claramente o resultado esperado.</p><div class="chips"><span>“Usa as cores da escola”</span><span>“Aumenta os botões”</span><span>“Adiciona pesquisa”</span></div></div></article>
+        <article class="step"><div class="step-no">06</div><div><span class="step-tag">PARTILHAR</span><h3>Publica ou usa localmente</h3><p>Podes abrir o <code>index.html</code> diretamente num computador da escola ou pedir ajuda ao Codex para publicar o site.</p><div class="done">Pronto para pedalar <span>→</span></div></div></article>
+      </div>
+    </section>
+
+    <section class="prompts-section" id="prompts">
+      <div class="section-head dark-text"><div><p class="section-label">PROMPTS PRONTOS</p><h2>Pede melhor. Cria melhor.</h2></div><p>Copia, cola no Codex e adapta os detalhes à tua escola.</p></div>
+      <div class="prompt-tabs" role="tablist"><button class="active" data-tab="base">Criar a app</button><button data-tab="visual">Melhorar o visual</button><button data-tab="funcao">Adicionar função</button></div>
+      <div class="big-prompt">
+        <div class="prompt-top"><span><i></i><i></i><i></i></span><b>Prompt para o Codex</b><button class="copy-button" id="copy-main" data-copy="Cria uma aplicação web em português de Portugal para gerir a requisição de bicicletas numa escola. Deve permitir registar nome do aluno, turma, número da bicicleta, estado inicial, hora automática de levantamento e hora de devolução. Inclui um painel com bicicletas atualmente em uso, histórico completo e exportação CSV. Guarda os dados localmente no navegador. O design deve ser moderno, acessível e funcionar bem em telemóvel.">⧉ <span>Copiar prompt</span></button></div>
+        <pre id="prompt-text">Cria uma aplicação web em português de Portugal para gerir a requisição de bicicletas numa escola.
+
+Deve permitir registar: nome do aluno, turma, número da bicicleta, estado inicial, hora automática de levantamento e hora de devolução.
+
+Inclui um painel com bicicletas atualmente em uso, histórico completo e exportação CSV. Guarda os dados localmente no navegador. O design deve ser moderno, acessível e funcionar bem em telemóvel.</pre>
+      </div>
+    </section>
+
+    <section class="result" id="resultado">
+      <div class="result-copy"><p class="section-label light">O RESULTADO</p><h2>Uma app simples.<br>Um impacto real.</h2><p>Menos papel, mais controlo e uma experiência clara para alunos e professores.</p><div class="result-stats"><span><b>3</b><small>ficheiros</small></span><span><b>100%</b><small>offline</small></span><span><b>∞</b><small>possibilidades</small></span></div></div>
+      <div class="mockup">
+        <div class="browser-bar"><i></i><i></i><i></i><span>app-bicicletas.escola.pt</span></div>
+        <div class="app-preview"><aside><b>🚲 Pedala</b><span class="selected">⌂ Painel</span><span>＋ Requisitar</span><span>≡ Histórico</span></aside><div class="preview-main"><small>BOM DIA 👋</small><h3>Painel de bicicletas</h3><div class="preview-cards"><span><i>EM USO</i><b>04</b></span><span><i>DISPONÍVEIS</i><b>12</b></span></div><div class="preview-list"><b>Requisições recentes</b><p><i>JS</i><span>Joana Silva<small>Bicicleta 08 · 10:32</small></span><em>Em uso</em></p><p><i>TM</i><span>Tiago Martins<small>Bicicleta 03 · 09:48</small></span><em>Em uso</em></p></div></div></div>
+      </div>
+    </section>
+
+    <section class="final-cta" id="comecar"><span class="large-wheel">◉</span><p class="section-label">A TUA VEZ</p><h2>Pronto para começar?</h2><p>Abre o Codex, cria uma pasta e usa o primeiro prompt. A tua aplicação está a poucas mensagens de distância.</p><a class="button dark" href="#prompts">Copiar o primeiro prompt <span>→</span></a></section>
+  </main>
+
+  <footer><a class="brand" href="#inicio"><span class="brand-wheel">⌁</span><span>Bicicletas <b>× Codex</b></span></a><p>Guia educativo · Feito para aprender, criar e partilhar.</p><a href="#inicio">Voltar ao topo ↑</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite">Prompt copiado!</div>
+  <script src="app.js"></script>
+</body>
+</html>
